@@ -5,6 +5,7 @@ import io
 import logging
 from typing import Any, Dict, List, Optional, Tuple
 import uuid
+# pyrefly: ignore [missing-import]
 import asyncpg
 
 from app.core.keycloak_client import keycloak_client
@@ -21,6 +22,8 @@ from app.schemas.user import (
     UserListResult,
 )
 from app.services.audit_service import audit_service
+
+logger = logging.getLogger(__name__)
 
 CATALOG_DEPARTMENT_COURSES: Dict[str, List[str]] = {
     "Department of Computer Sciences": [

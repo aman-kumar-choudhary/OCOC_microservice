@@ -21,7 +21,7 @@ class Settings(BaseSettings):
     REDIS_PASSWORD: str = ""
 
     # --- Hardware ---
-    INFERENCE_DEVICE: str = "cuda" # "cpu" or "cuda"
+    INFERENCE_DEVICE: str = "auto" # "auto", "cpu", or "cuda"
     DETECTION_CTX_ID: int = 0
 
     # --- Face Model Packs ---
